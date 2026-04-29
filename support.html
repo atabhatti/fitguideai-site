@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Support — FitGuideAI</title>
+<meta name="description" content="Get help with FitGuideAI. Contact us for support, bug reports, or feedback." />
+<style>
+  :root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --border: #30363d;
+    --text: #f0f6fc;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 4rem 1.5rem; }
+  h1 { font-size: 2.25rem; margin-bottom: 0.5rem; }
+  h2 { font-size: 1.25rem; margin-top: 0; margin-bottom: 0.5rem; }
+  p, li { color: var(--text); opacity: 0.9; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .nav { color: var(--muted); margin-bottom: 2rem; }
+  .lede { color: var(--muted); margin-bottom: 2.5rem; font-size: 1.1rem; }
+  .grid { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+  @media (min-width: 600px) { .grid { grid-template-columns: 1fr 1fr; } }
+  .card {
+    border: 1px solid var(--border);
+    background: var(--card);
+    border-radius: 1rem;
+    padding: 1.25rem;
+    text-decoration: none;
+    color: var(--text);
+    transition: border-color 0.15s, transform 0.15s;
+  }
+  .card:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-2px); }
+  .icon { font-size: 1.75rem; margin-bottom: 0.5rem; }
+  .email { color: var(--accent); font-size: 0.9rem; font-weight: 500; }
+  .desc { color: var(--muted); font-size: 0.9rem; margin: 0.4rem 0 0.6rem; }
+  .tips {
+    margin-top: 2.5rem;
+    border: 1px solid var(--border);
+    background: var(--card);
+    border-radius: 1rem;
+    padding: 1.25rem;
+  }
+  .tips h2 { margin-bottom: 0.75rem; }
+  .tips ul { padding-left: 1.5rem; margin: 0; }
+  .tips li { margin-bottom: 0.4rem; font-size: 0.95rem; color: var(--muted); }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 3rem 0 1rem; }
+</style>
+</head>
+<body>
+<main>
+  <p class="nav"><a href="./">FitGuideAI</a> · <a href="./privacy.html">Privacy</a> · <a href="./support.html">Support</a></p>
+  <h1>Support</h1>
+  <p class="lede">We're here to help. Choose the best way to reach us below.</p>
+
+  <div class="grid">
+    <a class="card" href="mailto:help@fitguideai.com">
+      <div class="icon">💬</div>
+      <h2>General Help</h2>
+      <p class="desc">Questions about the app, your account, workouts, or features.</p>
+      <p class="email">help@fitguideai.com</p>
+    </a>
+    <a class="card" href="mailto:bugs@fitguideai.com">
+      <div class="icon">🐛</div>
+      <h2>Bug Reports</h2>
+      <p class="desc">Found something broken? Let us know what happened and we'll fix it.</p>
+      <p class="email">bugs@fitguideai.com</p>
+    </a>
+  </div>
+
+  <section class="tips">
+    <h2>Tips for Bug Reports</h2>
+    <ul>
+      <li>Describe what you were doing when the issue occurred.</li>
+      <li>Include your device model and iOS version.</li>
+      <li>Attach screenshots or screen recordings if possible.</li>
+      <li>Mention if the issue happens every time or only sometimes.</li>
+    </ul>
+  </section>
+
+  <hr />
+  <p class="nav">FitGuideAI · iOS · TestFlight beta · <a href="./privacy.html">Privacy Policy</a></p>
+</main>
+</body>
+</html>
